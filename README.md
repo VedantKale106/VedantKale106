@@ -19,10 +19,10 @@
 ```java
 public class Vedant extends Developer {
 
-    String university  = "PCCOE — B.Tech Computer Science (Final Year)";
+    String Job =       = "Corporate Majdoor at Capgemini (Software Engineer)"
+    String university  = "PCCOE — B.Tech Computer Science (Completed)";
     String[] focus     = {"Java Full Stack", "Spring Ecosystem", "Microservices", "ML/AI"};
     String philosophy  = "Iroiro Arigato Gozaimashita 🙏";
-    boolean openToWork = true;
 
     public String[] currentlyLearning() {
         return new String[] {
