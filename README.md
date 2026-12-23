@@ -80,12 +80,35 @@ public class Vedant extends Developer {
 
 </div>
 
+### 🤖 GenAI, LLMs & RAG
+
+<div align="center">
+
+![FastAPI](https://img.shields.io/badge/FastAPI-★★★☆☆-009688?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=1a1a2e)
+![LangGraph](https://img.shields.io/badge/LangGraph-★★★☆☆-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white&labelColor=1a1a2e)
+![LangChain](https://img.shields.io/badge/LangChain-★★★☆☆-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white&labelColor=1a1a2e)
+![OpenAI](https://img.shields.io/badge/OpenAI-★★★☆☆-412991?style=for-the-badge&labelColor=1a1a2e)
+![Pydantic](https://img.shields.io/badge/Pydantic-★★★☆☆-E92063?style=for-the-badge&logo=pydantic&logoColor=white&labelColor=1a1a2e)
+![Asyncio](https://img.shields.io/badge/Asyncio-★★★☆☆-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=1a1a2e)
+![Multi-Agent Workflows](https://img.shields.io/badge/Multi--Agent%20Workflows-★★★☆☆-7C3AED?style=for-the-badge&labelColor=1a1a2e)
+![Prompt Guardrails](https://img.shields.io/badge/Prompt%20Guardrails-★★★☆☆-EF4444?style=for-the-badge&labelColor=1a1a2e)
+![RAG Pipelines](https://img.shields.io/badge/RAG%20Pipelines-★★★☆☆-6366F1?style=for-the-badge&labelColor=1a1a2e)
+![PyMuPDF](https://img.shields.io/badge/PyMuPDF-★★★☆☆-D93025?style=for-the-badge&labelColor=1a1a2e)
+![SSE Streaming](https://img.shields.io/badge/SSE%20Streaming-★★★☆☆-F59E0B?style=for-the-badge&labelColor=1a1a2e)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-★★★☆☆-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white&labelColor=1a1a2e)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-★★★☆☆-10B981?style=for-the-badge&labelColor=1a1a2e)
+
+</div>
+
 ### 🌐 Frontend & Web
 
 <div align="center">
 
 ![HTML5](https://img.shields.io/badge/HTML5-★★★☆☆-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=1a1a2e)
 ![CSS3](https://img.shields.io/badge/CSS3-★★★☆☆-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=1a1a2e)
+![JavaScript](https://img.shields.io/badge/JavaScript-★★★☆☆-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white&labelColor=1a1a2e)
+![Three.js](https://img.shields.io/badge/Three.js-★★★☆☆-000000?style=for-the-badge&logo=threedotjs&logoColor=white&labelColor=1a1a2e)
+![Web Speech API](https://img.shields.io/badge/Web%20Speech%20API-★★★☆☆-4285F4?style=for-the-badge&labelColor=1a1a2e)
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-★★★☆☆-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white&labelColor=1a1a2e)
 
 </div>
@@ -95,16 +118,33 @@ public class Vedant extends Developer {
 <div align="center">
 
 ![SQL](https://img.shields.io/badge/SQL-★★★☆☆-4479A1?style=for-the-badge&logo=mysql&logoColor=white&labelColor=1a1a2e)
+![SQLite](https://img.shields.io/badge/SQLite-★★★☆☆-003B57?style=for-the-badge&logo=sqlite&logoColor=white&labelColor=1a1a2e)
 ![MongoDB](https://img.shields.io/badge/MongoDB-★★★☆☆-47A248?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=1a1a2e)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-★★★☆☆-336791?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=1a1a2e)
 ![Redis](https://img.shields.io/badge/Redis-★★☆☆☆-DC382D?style=for-the-badge&logo=redis&logoColor=white&labelColor=1a1a2e)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-★★★☆☆-FF6F61?style=for-the-badge&labelColor=1a1a2e)
 ![Git](https://img.shields.io/badge/Git-★★★★☆-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=1a1a2e)
+![Postman](https://img.shields.io/badge/Postman-★★★☆☆-FF6C37?style=for-the-badge&logo=postman&logoColor=white&labelColor=1a1a2e)
+![Uvicorn](https://img.shields.io/badge/Uvicorn-★★★☆☆-499848?style=for-the-badge&labelColor=1a1a2e)
+![Pytest](https://img.shields.io/badge/Pytest-★★★☆☆-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white&labelColor=1a1a2e)
 ![Jupyter](https://img.shields.io/badge/Jupyter-★★★★☆-F37626?style=for-the-badge&logo=jupyter&logoColor=white&labelColor=1a1a2e)
 ![VSCode](https://img.shields.io/badge/VSCode-★★★★☆-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=1a1a2e)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-★★★★☆-000000?style=for-the-badge&logo=intellijidea&logoColor=white&labelColor=1a1a2e)
 ![R](https://img.shields.io/badge/R-★★★☆☆-276DC3?style=for-the-badge&logo=r&logoColor=white&labelColor=1a1a2e)
 
 </div>
+
+### 🧠 GenAI Capabilities & Soft Skills
+
+| Area | Skills |
+| --- | --- |
+| **LLM Orchestration** | Multi-agent workflows, LangGraph StateGraph orchestration, Prompt guardrails |
+| **RAG & Vector Search** | PyMuPDF extraction, 1,000-char overlapping chunks, OpenAI embeddings, ChromaDB metadata filtering, Grounded `[Page N]` citations |
+| **Streaming & APIs** | REST APIs, Server-Sent Events (SSE) token streaming, OpenAPI docs, Transactional turn locking, Resilient JSON/stream fallback retries |
+| **Agentic Simulation** | Multi-turn multi-agent debate, Batched async execution (`asyncio`), Structured LLM outputs (`Pydantic`), Judge JSON synthesis |
+| **3D & Voice UI** | JavaScript (ES Modules), Three.js (OrbitControls, Raycaster), Web Speech API |
+| **AI Dev & Testing** | Pytest, Prompt Engineering, AI Dev Tools |
+| **Add-On Skills** | Communication, Team Management, Peer Learning |
 
 ---
 
@@ -147,12 +187,19 @@ mindmap
       Feature Engineering
       Scikit-Learn
       Pandas & NumPy
+    🤖 GenAI & RAG
+      FastAPI · Asyncio · Pydantic
+      LangGraph & LangChain OpenAI
+      PyMuPDF & ChromaDB RAG
+      SSE Streaming & OpenAPI
     🌐 Web Dev
-      Frontend · HTML CSS
-      Backend · Flask
-      Databases · SQL MongoDB
+      Frontend · HTML CSS JS
+      3D & Voice · Three.js & Web Speech
+      Backend · Flask & FastAPI
+      Databases · SQL SQLite MongoDB
     🛠️ Tools
       Git & GitHub
+      Postman · Uvicorn · Pytest
       IntelliJ IDEA
       Jupyter & VSCode
       Maven
